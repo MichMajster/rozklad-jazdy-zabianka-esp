@@ -1,54 +1,24 @@
 {
   "departures": [
     {
-      "time": "19:05",
-      "destination": "Gdańsk Śródmieście",
-      "date": "04-12-2026"
-    },
-    {
-      "time": "19:09",
-      "destination": "Gdynia Chylonia",
-      "date": "04-12-2026"
+      "time": "19:04",
+      "destination": "Lębork",
+      "date": "05-12-2026"
     },
     {
       "time": "19:15",
       "destination": "Gdańsk Śródmieście",
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     {
-      "time": "19:19",
+      "time": "19:34",
       "destination": "Wejherowo",
-      "date": "04-12-2026"
-    },
-    {
-      "time": "19:29",
-      "destination": "Gdynia Cisowa",
-      "date": "04-12-2026"
-    },
-    {
-      "time": "19:30",
-      "destination": "Gdańsk Śródmieście",
-      "date": "04-12-2026"
-    },
-    {
-      "time": "19:39",
-      "destination": "Wejherowo",
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     {
       "time": "19:45",
       "destination": "Gdańsk Śródmieście",
-      "date": "04-12-2026"
-    },
-    {
-      "time": "19:49",
-      "destination": "Gdynia Cisowa",
-      "date": "04-12-2026"
-    },
-    {
-      "time": "19:59",
-      "destination": "Wejherowo",
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     }
   ]
 }

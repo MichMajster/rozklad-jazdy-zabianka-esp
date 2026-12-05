@@ -1,14 +1,19 @@
 {
   "departures": [
     {
-      "time": "00:20",
-      "destination": "Gdynia Cisowa",
-      "date": "04-12-2026"
+      "time": "00:01",
+      "destination": "Gdańsk Główny",
+      "date": "05-12-2026"
     },
     {
-      "time": "00:26",
+      "time": "00:20",
+      "destination": "Gdynia Cisowa",
+      "date": "05-12-2026"
+    },
+    {
+      "time": "00:31",
       "destination": "Gdańsk Główny",
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     }
   ]
 }
