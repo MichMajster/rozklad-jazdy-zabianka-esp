@@ -1,34 +1,29 @@
 {
   "departures": [
     {
-      "time": "09:16",
-      "destination": "Gdańsk Śródmieście",
-      "date": "12-12-2026"
-    },
-    {
       "time": "09:19",
       "destination": "Wejherowo",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
-      "time": "09:26",
+      "time": "09:27",
       "destination": "Gdańsk Śródmieście",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "09:39",
       "destination": "Wejherowo",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
-      "time": "09:46",
+      "time": "09:55",
       "destination": "Gdańsk Śródmieście",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "09:59",
       "destination": "Wejherowo",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     }
   ]
 }

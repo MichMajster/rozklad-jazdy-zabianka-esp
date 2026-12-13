@@ -3,32 +3,32 @@
     {
       "time": "18:16",
       "destination": "Gdańsk Śródmieście",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "18:19",
       "destination": "Wejherowo",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "18:36",
       "destination": "Gdańsk Śródmieście",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "18:39",
       "destination": "Wejherowo",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "18:56",
       "destination": "Gdańsk Śródmieście",
-      "date": "12-12-2026"
+      "date": "13-12-2026"
     },
     {
       "time": "18:59",
-      "destination": "Lębork",
-      "date": "12-12-2026"
+      "destination": "Wejherowo",
+      "date": "13-12-2026"
     }
   ]
 }
