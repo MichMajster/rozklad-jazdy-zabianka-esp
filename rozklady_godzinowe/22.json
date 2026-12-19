@@ -1,24 +1,19 @@
 {
   "departures": [
     {
-      "time": "22:04",
-      "destination": "Gdynia Cisowa",
-      "date": "18-12-2026"
-    },
-    {
       "time": "22:15",
       "destination": "Gdańsk Śródmieście",
-      "date": "18-12-2026"
+      "date": "19-12-2026"
     },
     {
       "time": "22:19",
       "destination": "Wejherowo",
-      "date": "18-12-2026"
+      "date": "19-12-2026"
     },
     {
-      "time": "22:49",
+      "time": "22:55",
       "destination": "Wejherowo",
-      "date": "18-12-2026"
+      "date": "19-12-2026"
     }
   ]
 }
