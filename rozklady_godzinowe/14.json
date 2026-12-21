@@ -1,34 +1,64 @@
 {
   "departures": [
     {
-      "time": "14:03",
+      "time": "14:05",
       "destination": "Gdańsk Śródmieście",
-      "date": "20-12-2026"
+      "date": "21-12-2026"
     },
     {
-      "time": "14:21",
-      "destination": "Wejherowo",
-      "date": "20-12-2026"
+      "time": "14:09",
+      "destination": "Rumia",
+      "date": "21-12-2026"
+    },
+    {
+      "time": "14:15",
+      "destination": "Gdańsk Śródmieście",
+      "date": "21-12-2026"
+    },
+    {
+      "time": "14:19",
+      "destination": "Gdynia Cisowa",
+      "date": "21-12-2026"
     },
     {
       "time": "14:25",
       "destination": "Gdańsk Śródmieście",
-      "date": "20-12-2026"
+      "date": "21-12-2026"
     },
     {
-      "time": "14:41",
+      "time": "14:29",
       "destination": "Wejherowo",
-      "date": "20-12-2026"
+      "date": "21-12-2026"
+    },
+    {
+      "time": "14:35",
+      "destination": "Gdańsk Śródmieście",
+      "date": "21-12-2026"
+    },
+    {
+      "time": "14:39",
+      "destination": "Wejherowo",
+      "date": "21-12-2026"
     },
     {
       "time": "14:45",
       "destination": "Gdańsk Śródmieście",
-      "date": "20-12-2026"
+      "date": "21-12-2026"
+    },
+    {
+      "time": "14:49",
+      "destination": "Wejherowo",
+      "date": "21-12-2026"
+    },
+    {
+      "time": "14:52",
+      "destination": "Gdańsk Śródmieście",
+      "date": "21-12-2026"
     },
     {
       "time": "14:59",
       "destination": "Wejherowo",
-      "date": "20-12-2026"
+      "date": "21-12-2026"
     }
   ]
 }
