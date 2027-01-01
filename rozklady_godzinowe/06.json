@@ -1,69 +1,24 @@
 {
   "departures": [
     {
-      "time": "06:04",
-      "destination": "Reda",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:05",
-      "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
-    },
-    {
       "time": "06:15",
       "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
+      "date": "01-01-2027"
     },
     {
       "time": "06:19",
       "destination": "Lębork",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:22",
-      "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:29",
-      "destination": "Wejherowo",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:32",
-      "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:39",
-      "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:39",
-      "destination": "Reda",
-      "date": "31-12-2026"
+      "date": "01-01-2027"
     },
     {
       "time": "06:45",
       "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
+      "date": "01-01-2027"
     },
     {
       "time": "06:49",
       "destination": "Wejherowo",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:52",
-      "destination": "Gdańsk Śródmieście",
-      "date": "31-12-2026"
-    },
-    {
-      "time": "06:56",
-      "destination": "Gdynia Cisowa",
-      "date": "31-12-2026"
+      "date": "01-01-2027"
     }
   ]
 }
