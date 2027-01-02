@@ -1,24 +1,54 @@
 {
   "departures": [
     {
-      "time": "08:15",
+      "time": "08:00",
       "destination": "Gdańsk Śródmieście",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
+    },
+    {
+      "time": "08:04",
+      "destination": "Gdynia Chylonia",
+      "date": "02-01-2027"
+    },
+    {
+      "time": "08:18",
+      "destination": "Gdańsk Śródmieście",
+      "date": "02-01-2027"
     },
     {
       "time": "08:19",
       "destination": "Wejherowo",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
+    },
+    {
+      "time": "08:30",
+      "destination": "Gdańsk Śródmieście",
+      "date": "02-01-2027"
+    },
+    {
+      "time": "08:34",
+      "destination": "Gdynia Chylonia",
+      "date": "02-01-2027"
     },
     {
       "time": "08:38",
       "destination": "Gdańsk Śródmieście",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
+    },
+    {
+      "time": "08:45",
+      "destination": "Gdańsk Śródmieście",
+      "date": "02-01-2027"
     },
     {
       "time": "08:49",
       "destination": "Wejherowo",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
+    },
+    {
+      "time": "08:55",
+      "destination": "Gdańsk Śródmieście",
+      "date": "02-01-2027"
     }
   ]
 }

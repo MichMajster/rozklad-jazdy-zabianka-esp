@@ -3,22 +3,27 @@
     {
       "time": "06:15",
       "destination": "Gdańsk Śródmieście",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
     },
     {
       "time": "06:19",
       "destination": "Lębork",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
+    },
+    {
+      "time": "06:32",
+      "destination": "Gdańsk Śródmieście",
+      "date": "02-01-2027"
     },
     {
       "time": "06:45",
       "destination": "Gdańsk Śródmieście",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
     },
     {
       "time": "06:49",
       "destination": "Wejherowo",
-      "date": "01-01-2027"
+      "date": "02-01-2027"
     }
   ]
 }
